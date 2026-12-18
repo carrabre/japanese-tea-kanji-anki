@@ -1,0 +1,2129 @@
+{
+  "schema_version": "1.0.0",
+  "deck_name": "Japanese Tea Label Kanji",
+  "source": "https://www.prefecturestea.com/japanese-tea-label-decoder",
+  "quiz_url": "https://www.prefecturestea.com/japanese-tea-label-quiz",
+  "total_terms": 91,
+  "terms": [
+    {
+      "id": "sencha",
+      "kanji": "煎茶",
+      "kana": "せんちゃ",
+      "romaji": "Sencha",
+      "english": "Steamed sun-grown green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Japan's signature loose leaf green tea: sun-grown shoots steamed promptly after picking and rolled into fine emerald needles.",
+      "buying_tip": "Check whether the label adds steaming depth (浅蒸し or 深蒸し) and brew around 70–80°C (158–176°F) for 60 seconds.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/sencha",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "matcha",
+      "kanji": "抹茶",
+      "kana": "まっちゃ",
+      "romaji": "Matcha",
+      "english": "Finely milled tencha",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Shade-grown tencha leaves deveined and slow-ground into micro-fine powder meant to be whisked directly into water or milk.",
+      "buying_tip": "Look for 抹茶 as the tea name. Watch for 入り (iri, 'with/added'): 抹茶入り means matcha is blended into loose leaf or rice tea — it is steeped, not whisked as pure matcha.",
+      "aliases": [
+        "matcha powder",
+        "抹茶パウダー",
+        "maccha",
+        "maccha powder"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/matcha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "hojicha",
+      "kanji": "ほうじ茶",
+      "kana": "ほうじちゃ",
+      "romaji": "Hojicha",
+      "english": "High-heat roasted green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Roasted green tea made from leaves or stems. The roast gives it a toasty aroma and a brown color.",
+      "buying_tip": "For loose leaves, steep 5 g in 250 ml at 90–95°C for 30 seconds and strain. If you see パウダー, check the ingredients before preparing it as a powder.",
+      "aliases": [
+        "焙じ茶",
+        "ほうじちゃ",
+        "hōjicha",
+        "houjicha",
+        "roasted tea",
+        "roasted green tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/hojicha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "genmaicha",
+      "kanji": "玄米茶",
+      "kana": "げんまいちゃ",
+      "romaji": "Genmaicha",
+      "english": "Green tea with toasted rice",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Genmai means brown rice. Some blends use polished white rice instead. Popped grains give the tea its nickname, popcorn tea.",
+      "buying_tip": "Look for 抹茶入り玄米茶 if you want a blend with matcha added for a greener cup.",
+      "aliases": [
+        "popcorn tea",
+        "brown rice tea",
+        "roasted rice tea",
+        "toasted rice tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/genmaicha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "gyokuro",
+      "kanji": "玉露",
+      "kana": "ぎょくろ",
+      "romaji": "Gyokuro",
+      "english": "Shade-grown jade dew tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Japan's highest-grade leaf tea, shaded from direct sunlight for 20+ days before harvest to lock in intense savory umami broth.",
+      "buying_tip": "Requires cool water (50–60°C / 122–140°F) and a small teapot with high leaf ratio; boiling water ruins its sweetness.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/gyokuro",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "kabusecha",
+      "kanji": "かぶせ茶",
+      "kana": "かぶせちゃ",
+      "romaji": "Kabusecha",
+      "english": "Partially shaded green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Covered with shade netting for roughly 7–14 days before harvest — bridging crisp everyday sencha and brothy gyokuro.",
+      "buying_tip": "One of the best value upgrades in Japanese tea; brew around 60–70°C (140–158°F) for creamy sweetness.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/kabusecha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "tencha",
+      "kanji": "碾茶",
+      "kana": "てんちゃ",
+      "romaji": "Tencha",
+      "english": "Unmilled shade-grown matcha leaf",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Shaded leaves steamed and dried flat without rolling, then stripped of stems and veins before milling into matcha.",
+      "buying_tip": "Rarely sold unmilled outside specialty houses; steep gently at 60°C for a silky, ultra-clean shaded leaf infusion.",
+      "aliases": [
+        "てん茶",
+        "碾ちゃ"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/what-is-tencha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "bancha",
+      "kanji": "番茶",
+      "kana": "ばんちゃ",
+      "romaji": "Bancha",
+      "english": "Everyday mature-leaf green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Larger, tougher leaves harvested later in summer or autumn after spring shoots, prized for a clean, earthy, low-bitterness daily cup.",
+      "buying_tip": "Forgiving with hot water (90–95°C) and great alongside savory meals or as a gentle afternoon infusion.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/what-is-bancha",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "kukicha",
+      "kanji": "茎茶",
+      "kana": "くきちゃ",
+      "romaji": "Kukicha",
+      "english": "Green tea stem and twig tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Crafted from sweet, aromatic young tea stems sorted out during sencha or gyokuro finishing — crisp, clean, and light in caffeine.",
+      "buying_tip": "Look for green kukicha (75–80°C steep) for refreshing sweetness, or roasted kuki-hojicha (Ishikawa's Kaga Bocha is the best-known example) for toasted warmth.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/kukicha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "konacha",
+      "kanji": "粉茶",
+      "kana": "こなちゃ",
+      "romaji": "Konacha",
+      "english": "Fine sieved leaf fragments",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Tiny leaf fragments sieved during sencha and gyokuro refining — famous as the brisk, vibrant tea served at sushi counters.",
+      "buying_tip": "Use a fine mesh strainer to catch the tiny pieces. Try a short steep of 20 to 30 seconds.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/konacha",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "ryokucha",
+      "kanji": "緑茶",
+      "kana": "りょくちゃ",
+      "romaji": "Ryokucha",
+      "english": "Green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "A broad name for green tea. You might see it on the ingredients line even when a more specific tea name appears on the front.",
+      "buying_tip": "Look for the product name near 名称. Check for 煎茶 (sencha) or 抹茶 (matcha) to narrow down the style.",
+      "aliases": [
+        "green tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/matcha-vs-green-tea",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "mugicha",
+      "kanji": "麦茶",
+      "kana": "むぎちゃ",
+      "romaji": "Mugicha",
+      "english": "Roasted barley tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Roasted barley gives mugicha its toasted cereal aroma. It can be brewed hot or cold.",
+      "buying_tip": "Roasted barley grain is naturally caffeine-free (unlike ほうじ茶, which is roasted tea leaf and still has caffeine). Look for 大麦 (おおむぎ, barley) under 原材料名 (ingredients).",
+      "aliases": [
+        "むぎ茶",
+        "barley tea",
+        "roasted barley tea",
+        "mugi cha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/mugicha",
+      "source_url": "https://www.itoen.jp/products/41447/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "sobacha",
+      "kanji": "蕎麦茶",
+      "kana": "そばちゃ",
+      "romaji": "Sobacha",
+      "english": "Roasted buckwheat tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Sobacha is made from roasted buckwheat. The first two characters, 蕎麦, form the word soba.",
+      "buying_tip": "Allergy check: 蕎麦 (soba) is buckwheat, whereas 麦 (mugi) is barley. Look for 韃靼 or ダッタン for Tartary buckwheat (Dattan sobacha), or そばの実 (buckwheat kernels) in the ingredients.",
+      "aliases": [
+        "そば茶",
+        "buckwheat tea",
+        "roasted buckwheat tea",
+        "soba cha",
+        "韃靼そば茶",
+        "ダッタンそば茶",
+        "韃靼蕎麦茶",
+        "だったんそばちゃ",
+        "国内産韃靼そば茶",
+        "Dattan sobacha",
+        "Tartary buckwheat tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/sobacha",
+      "source_url": "https://www.itoen.jp/products/41519/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "kamairicha",
+      "kanji": "釜炒り茶",
+      "kana": "かまいりちゃ",
+      "romaji": "Kamairicha",
+      "english": "Pan-fired green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "釜炒り means pan-fired. On a packet of curled green tea, 釜炒り製玉緑茶 is the full name for kamairicha. The hot pan gives the leaves a lightly toasted aroma.",
+      "buying_tip": "Start with 4.5 g in 180 ml of water at 85°C for 75 seconds. Follow the packet if the producer suggests a different steep.",
+      "aliases": [
+        "釜炒り製玉緑茶",
+        "釡炒り製玉緑茶",
+        "釡炒り茶",
+        "かまいりせいたまりょくちゃ",
+        "kamairi-sei tamaryokucha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/kamairicha",
+      "source_url": "https://www.nihon-cha.or.jp/pdf/meisyou180710.pdf",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "tamaryokucha",
+      "kanji": "玉緑茶",
+      "kana": "たまりょくちゃ",
+      "romaji": "Tamaryokucha",
+      "english": "Curled green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "玉緑茶 describes the curl of the leaves. 蒸し製玉緑茶 is steamed. If the packet says only 玉緑茶 or グリ茶 (guricha), check the processing details before choosing a brewing temperature.",
+      "buying_tip": "For the steamed style, try 4.5 g in 180 ml at 75°C for 60 seconds. If you see 釜炒り, use the hotter kamairicha recipe.",
+      "aliases": [
+        "蒸し製玉緑茶",
+        "むしせいたまりょくちゃ",
+        "mushisei tamaryokucha",
+        "グリ茶",
+        "ぐりちゃ",
+        "guricha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/tamaryokucha",
+      "source_url": "https://www.nihon-cha.or.jp/pdf/meisyou180710.pdf",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "wakocha",
+      "kanji": "和紅茶",
+      "kana": "わこうちゃ",
+      "romaji": "Wakocha",
+      "english": "Japanese single-origin black tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Fully oxidized tea made in Japan from gentle domestic cultivars (like Benifuuki or Yamanami), offering honeyed sweetness without harsh tannins.",
+      "buying_tip": "Try Japanese black tea plain without milk or sugar first — brew near boiling (95–100°C) for 2–3 minutes.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/japanese-black-tea",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "funmatsucha",
+      "kanji": "粉末茶",
+      "kana": "ふんまつちゃ",
+      "romaji": "Funmatsucha",
+      "english": "Powdered tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Ground tea leaves. 粉末緑茶 means powdered green tea. Those four characters alone leave the type of green tea open.",
+      "buying_tip": "粉末茶 is pulverized green tea (often sencha) that costs far less than true shaded 抹茶. Stir into water and swirl the last sip since fine leaf particles settle.",
+      "aliases": [
+        "粉末緑茶",
+        "ふんまつりょくちゃ",
+        "funmatsu ryokucha",
+        "powdered green tea",
+        "green tea powder",
+        "ground tea",
+        "tea powder",
+        "powdered tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/matcha-vs-green-tea",
+      "source_url": "https://www.itoen.jp/customer/faq/38948/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "powdered-sencha",
+      "kanji": "粉末煎茶",
+      "kana": "ふんまつせんちゃ",
+      "romaji": "Funmatsu sencha",
+      "english": "Powdered sencha",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Sencha leaves are rolled and dried before grinding. Matcha starts with tencha, which dries without rolling.",
+      "buying_tip": "Look for 煎茶 (sencha) or 抹茶 (matcha) on the packet. 粉末 means powder and can describe several kinds of tea.",
+      "aliases": [
+        "sencha powder",
+        "sencha green tea powder",
+        "powdered sencha green tea",
+        "powdered sencha tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/matcha-vs-green-tea#matcha-powder",
+      "source_url": "https://www.ja-kakegawa.jp/shop/matcha_sencha.php",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "matcha-latte",
+      "kanji": "抹茶ラテ",
+      "kana": "まっちゃらて",
+      "romaji": "Matcha latte",
+      "english": "Matcha with milk",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "ラテ and オレ describe a milky drink. On a powder packet, check the ingredients to see whether the maker has already added sugar or creamer.",
+      "buying_tip": "For example, MUJI’s 宇治抹茶ラテ lists sugar and creaming powder before matcha. Its 17 g serving measures the whole mix. Follow the packet directions for the amount of water or milk.",
+      "aliases": [
+        "抹茶オレ",
+        "抹茶オーレ",
+        "matcha latte mix",
+        "matcha au lait"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/matcha",
+      "source_url": "https://www.muji.com/public/media/jp/doc/item/13_4550583992545_00001.pdf",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "hojicha-powder",
+      "kanji": "ほうじ茶パウダー",
+      "kana": "ほうじちゃぱうだー",
+      "romaji": "Hojicha powder",
+      "english": "Powdered roasted green tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "パウダー and 粉末 both mean powder. For plain hojicha powder, the roasted tea itself is ground fine enough to whisk into a drink.",
+      "buying_tip": "Check 原材料名 (ingredients). If tea is the only ingredient, whisk 3 g with a little warm water for a latte, then add milk. A mix containing sugar or creamer needs its own packet directions.",
+      "aliases": [
+        "焙じ茶パウダー",
+        "ほうじ茶粉末",
+        "焙じ茶粉末",
+        "粉末ほうじ茶",
+        "粉末焙じ茶",
+        "houjicha powder",
+        "hōjicha powder",
+        "hojicha paudā",
+        "hojicha paudaa"
+      ],
+      "guide_url": "https://www.prefecturestea.com/how-to/how-to-make-hojicha-latte",
+      "source_url": "https://jhba.jp/product/17566/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "hojicha-latte",
+      "kanji": "ほうじ茶ラテ",
+      "kana": "ほうじちゃらて",
+      "romaji": "Hojicha latte",
+      "english": "Roasted tea latte",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "ラテ means latte. A packet labeled ほうじ茶ラテ may contain a prepared drink mix. The name alone does not tell you what has been added.",
+      "buying_tip": "Look under 原材料名 (ingredients) for 砂糖 (sugar) or クリーミングパウダー (creaming powder) — commercial stick mixes (like AGF) often list both before tea. Follow the serving size printed on your packet.",
+      "aliases": [
+        "焙じ茶ラテ",
+        "ほうじ茶オレ",
+        "焙じ茶オレ",
+        "houjicha latte",
+        "hōjicha latte",
+        "hojicha rate",
+        "hojicha latte mix",
+        "houjicha latte mix",
+        "hōjicha latte mix",
+        "houjicha latte powder",
+        "hōjicha latte powder",
+        "hojicha latte powder"
+      ],
+      "guide_url": "https://www.prefecturestea.com/how-to/how-to-make-hojicha-latte#hojicha-latte-mix",
+      "source_url": "https://agf.ajinomoto.co.jp/product/detail/30426",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "bocha",
+      "kanji": "棒茶",
+      "kana": "ぼうちゃ",
+      "romaji": "Bōcha",
+      "english": "Stick tea (tea stems)",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Bōcha means stick tea. Some regions use this name for thick tea stems. The two characters alone don’t tell you whether the stems were roasted.",
+      "buying_tip": "Look for 加賀棒茶 (Kaga bōcha) for roasted stems from Ishikawa’s tea makers. For plain 棒茶, check the maker’s brewing directions before choosing a water temperature.",
+      "aliases": [
+        "bocha",
+        "boucha",
+        "bocha tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/kukicha",
+      "source_url": "https://www.ocha.tv/varieties/nihoncha_varieties/kukicha/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "gyokuro-powder",
+      "kanji": "玉露パウダー",
+      "kana": "ぎょくろパウダー",
+      "romaji": "Gyokuro paudā",
+      "english": "Gyokuro powder",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Ground gyokuro leaves. Gyokuro is rolled before drying. Matcha is ground from unrolled tencha.",
+      "buying_tip": "Check the packet for powder directions. A steeping time for whole gyokuro leaves won’t apply.",
+      "aliases": [
+        "powdered gyokuro",
+        "ground gyokuro"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/gyokuro#gyokuro-powder",
+      "source_url": "https://www.ibicha-tea.shop/view/item/000000000143?category_page_id=ct12",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "hakucha",
+      "kanji": "白茶",
+      "kana": "はくちゃ",
+      "romaji": "Hakucha",
+      "english": "White tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "White tea is made by withering and drying the leaves. These characters describe the tea style.",
+      "buying_tip": "Look for a country or region of origin elsewhere on the package to check where the tea was grown.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/japanese-white-tea",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "ichibancha-iri-hojicha",
+      "kanji": "一番茶入りほうじ茶",
+      "kana": "いちばんちゃいりほうじちゃ",
+      "romaji": "Ichibancha-iri hojicha",
+      "english": "Hojicha blended with first-flush tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "ほうじ茶 is roasted green tea, and 一番茶入り means the maker blended in some spring first-harvest leaf.",
+      "buying_tip": "Supermarket label pitfall: 一番茶入り only indicates first-flush leaf is included — the wording alone gives no percentage, unlike 100% 一番茶.",
+      "aliases": [
+        "一番茶入ほうじ茶",
+        "一番茶入り焙じ茶",
+        "いちばんちゃいりほうじちゃ",
+        "ichibancha iri houjicha",
+        "ichibancha iri hōjicha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/hojicha",
+      "source_url": "https://www.itoen.jp/products/41784/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "instant-tea",
+      "kanji": "インスタントティー",
+      "kana": "いんすたんとてぃー",
+      "romaji": "Insutanto tī",
+      "english": "Instant tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "A producer brews tea and dries the extract to make a soluble powder. 紅茶エキスパウダー means black tea extract powder.",
+      "buying_tip": "Dissolve it according to the packet. Check the ingredients for any added ground leaf, which can settle in your cup.",
+      "aliases": [
+        "instant tea",
+        "instant green tea",
+        "instant black tea",
+        "instant black tea powder",
+        "インスタント紅茶",
+        "紅茶エキスパウダー",
+        "インスタント緑茶",
+        "insutanto ti"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.itoen.jp/customer/faq/38948/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "karigane",
+      "kanji": "雁ヶ音",
+      "kana": "かりがね",
+      "romaji": "Karigane",
+      "english": "Stem tea from sencha or gyokuro",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "In Kyoto and Shiga, karigane is a name for kukicha (茎茶). Tea makers sort out the stems while finishing sencha or gyokuro.",
+      "buying_tip": "Look for 玉露 (gyokuro) or 煎茶 (sencha) beside the name to see which tea the stems came from.",
+      "aliases": [
+        "雁ケ音",
+        "雁が音"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/what-is-karigane-tea",
+      "source_url": "https://www.senkien.jp/c/tea/karigane",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "konbu-cha",
+      "kanji": "昆布茶",
+      "kana": "こんぶちゃ",
+      "romaji": "Konbu-cha",
+      "english": "Japanese kelp tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "昆布 means kelp. Look for 昆布茶 or こんぶ茶 on a packet of savory kelp granules to dissolve in hot water.",
+      "buying_tip": "梅 means plum, as in 梅こんぶ茶 (plum kelp tea). コンブチャ can also mean fermented kombucha. Look for 昆布 (kelp) in the ingredients. 紅茶キノコ refers to the fermented drink.",
+      "aliases": [
+        "こんぶ茶",
+        "こぶ茶",
+        "こぶちゃ",
+        "梅昆布茶",
+        "梅こんぶ茶",
+        "梅こぶ茶",
+        "kombu tea",
+        "kelp tea",
+        "konbu tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/kombucha-kelp-tea",
+      "source_url": "https://www.marukome.co.jp/marukome_omiso/hakkoubishoku/20260723/23543/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "matcha-iri-genmaicha",
+      "kanji": "抹茶入り玄米茶",
+      "kana": "まっちゃいりげんまいちゃ",
+      "romaji": "Matcha-iri genmaicha",
+      "english": "Genmaicha blended with matcha",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "玄米茶 is green tea with toasted rice, and 抹茶入り means matcha powder is blended in for a brighter emerald cup and extra umami.",
+      "buying_tip": "Watch for 入り (iri, 'with/added'): this is steeped as leaf tea or a tea bag — it is NOT pure whisking matcha. Check for ティーバッグ (tea bag) or インスタント (instant powder).",
+      "aliases": [
+        "抹茶入玄米茶",
+        "まっちゃいりげんまいちゃ",
+        "genmaicha with matcha",
+        "matcha genmaicha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/genmaicha",
+      "source_url": "https://www.itoen.jp/products/61210/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "mecha",
+      "kanji": "芽茶",
+      "kana": "めちゃ",
+      "romaji": "Mecha",
+      "english": "Green tea bud tips",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "芽 means bud. Mecha consists of small bud and leaf tips sorted out when finishing sencha or gyokuro.",
+      "buying_tip": "Check the first character. 芽茶 gives you bud tips to steep. 抹茶 (matcha) gives you powder to whisk.",
+      "aliases": [
+        "bud tea",
+        "Japanese bud tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/mecha",
+      "source_url": "https://www.ocha.tv/varieties/nihoncha_varieties/kukicha/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "obukucha",
+      "kanji": "大福茶",
+      "kana": "おおぶくちゃ",
+      "romaji": "Obukucha",
+      "english": "New Year tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Tea shared at New Year as a wish for good fortune. The blend varies by maker.",
+      "buying_tip": "Look for 玄米茶 if you want toasted rice. Other versions pair tea with pickled plum and kelp.",
+      "aliases": [
+        "oobukucha",
+        "good fortune tea",
+        "Japanese New Year tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/genmaicha#obukucha",
+      "source_url": "https://global.ippodo-tea.co.jp/blogs/story/holidays",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "sakurayu",
+      "kanji": "桜湯",
+      "kana": "さくらゆ",
+      "romaji": "Sakurayu",
+      "english": "Salted cherry blossom infusion",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "桜 means cherry blossom and 湯 means hot water. The pickled flower opens as it floats in the cup.",
+      "buying_tip": "Look for 桜の花漬け if you want the whole blossoms. They are preserved in salt and plum vinegar.",
+      "aliases": [
+        "桜の花漬け",
+        "さくらのはなづけ",
+        "cherry blossom tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/sakurayu",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/sakura_no_hana_zuke.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "sanpin-cha",
+      "kanji": "さんぴん茶",
+      "kana": "さんぴんちゃ",
+      "romaji": "Sanpin-cha",
+      "english": "Okinawan jasmine tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "In Okinawa, this is the name for tea scented with jasmine. The base is usually green tea.",
+      "buying_tip": "The name alone doesn’t tell you where the leaves grew. Look for 原料原産地名 (origin of the raw ingredients) on the back.",
+      "aliases": [
+        "sanpin tea",
+        "jasmine tea",
+        "沖縄ポッカさんぴん茶"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/sanpin-cha-okinawa",
+      "source_url": "https://www.pokkasapporo-fb.jp/products/cha/jasmin-tea/WR69.html",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "uroncha",
+      "kanji": "烏龍茶",
+      "kana": "うーろんちゃ",
+      "romaji": "Ūroncha",
+      "english": "Oolong tea",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "ウーロン茶 and 烏龍茶 both mean oolong tea. You may see one on the front and the other in the ingredients.",
+      "buying_tip": "Look for a country in parentheses. Ito En lists 烏龍茶（中国） on its 500 ml bottle, which means the oolong comes from China.",
+      "aliases": [
+        "ウーロン茶",
+        "烏龍茶（中国）"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-oolong-tea#oolong-label",
+      "source_url": "https://www.itoen.jp/products/41192/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "wakocha-powder",
+      "kanji": "和紅茶パウダー",
+      "kana": "わこうちゃぱうだー",
+      "romaji": "Wakōcha paudā",
+      "english": "Japanese black tea powder",
+      "category_slug": "tea-style",
+      "category": "Tea Style",
+      "meaning": "Japanese black tea ground into powder. The leaf stays in your cup and can settle.",
+      "buying_tip": "Stir the powder into water. If the ingredients also list tea extract, follow the packet’s mixing directions.",
+      "aliases": [
+        "wakocha powder",
+        "Japanese black tea powder",
+        "powdered wakocha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/japanese-black-tea",
+      "source_url": "https://ujichagang.com/products/2025%E5%B9%B4%E5%8F%8E%E7%A9%AB-%E5%92%8C%E7%B4%85%E8%8C%B6%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC?variant=56802187640998",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::tea-style"
+      ]
+    },
+    {
+      "id": "ichibancha",
+      "kanji": "一番茶",
+      "kana": "いちばんちゃ",
+      "romaji": "Ichibancha",
+      "english": "First flush (spring harvest)",
+      "category_slug": "harvest-flush",
+      "category": "Harvest & Flush",
+      "meaning": "The year's first spring harvest picked after winter dormancy, naturally richest in sweet L-theanine amino acids and fresh aroma.",
+      "buying_tip": "Prioritize 一番茶 on sencha, fukamushi, gyokuro, and ceremonial matcha pouches whenever you want peak sweetness and low bitterness.",
+      "aliases": [
+        "first harvest",
+        "first flush",
+        "1st flush",
+        "first picking"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-tea-harvest-seasons",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::harvest-flush",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "shincha",
+      "kanji": "新茶",
+      "kana": "しんちゃ",
+      "romaji": "Shincha",
+      "english": "New tea of the spring season",
+      "category_slug": "harvest-flush",
+      "category": "Harvest & Flush",
+      "meaning": "Freshly packed earliest first-flush ichibancha released right after spring picking (late March in Kagoshima through May in Uji/Shizuoka).",
+      "buying_tip": "Drink within a few weeks of opening (at most about 1–2 months), and steep slightly cooler (~70°C / 158°F) to bring out the tender spring aroma.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/what-is-shincha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::harvest-flush",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "nibancha",
+      "kanji": "二番茶",
+      "kana": "にばんちゃ",
+      "romaji": "Nibancha",
+      "english": "Second flush (summer harvest)",
+      "category_slug": "harvest-flush",
+      "category": "Harvest & Flush",
+      "meaning": "Leaves harvested roughly 45 days after first flush in June–July; higher sun exposure yields more catechins and a brisker, crisper cup.",
+      "buying_tip": "Great everyday value for iced green tea or brisk afternoon sencha, though less sweet and umami-dense than ichibancha.",
+      "aliases": [
+        "second harvest",
+        "second flush",
+        "2nd flush",
+        "second picking"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-tea-harvest-seasons",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::harvest-flush"
+      ]
+    },
+    {
+      "id": "shuto-bancha",
+      "kanji": "秋冬番茶",
+      "kana": "しゅうとうばんちゃ",
+      "romaji": "Shuto Bancha",
+      "english": "Autumn/winter late-harvest tea",
+      "category_slug": "harvest-flush",
+      "category": "Harvest & Flush",
+      "meaning": "A late harvest of mature tea leaves. In Shizuoka, growers often pick this crop in autumn, around October.",
+      "buying_tip": "秋冬 describes the harvest season. Check the packet for ほうじ茶 if you want roasted tea.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/what-is-bancha",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::harvest-flush"
+      ]
+    },
+    {
+      "id": "kuradashi",
+      "kanji": "蔵出し",
+      "kana": "くらだし",
+      "romaji": "Kuradashi",
+      "english": "Cellar-aged autumn release tea",
+      "category_slug": "harvest-flush",
+      "category": "Harvest & Flush",
+      "meaning": "Spring first-flush leaves cold-stored in sealed containers until autumn, rounding sharp green edges into a mellow, deeper aroma.",
+      "buying_tip": "Look for kuradashi releases in September–November when you want spring umami softened into cozy autumn smoothness.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-tea-harvest-seasons",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::harvest-flush",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "fukamushi-cha",
+      "kanji": "深蒸し茶",
+      "kana": "ふかむしちゃ",
+      "romaji": "Fukamushi-cha",
+      "english": "Deep-steamed green tea",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Steamed 2–3 times longer (60–120 seconds) than standard sencha, breaking down leaf cells for a cloudy emerald cup with plush sweetness.",
+      "buying_tip": "Use a fine stainless-steel mesh kyusu strainer and keep the first steep brief (30–45 seconds) so fine particles pour cleanly.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/fukamushi-sencha",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing"
+      ]
+    },
+    {
+      "id": "asamushi-cha",
+      "kanji": "浅蒸し茶",
+      "kana": "あさむしちゃ",
+      "romaji": "Asamushi-cha",
+      "english": "Light-steamed needle green tea",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Steamed briefly (~20–30 seconds) so leaves stay whole and glossy, producing a clear pale-gold liquor with crisp floral fragrance.",
+      "buying_tip": "Choose asamushi when you value delicate top-note aroma and visual clarity in a ceramic kyusu; steep 60–90 seconds.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/asamushi-vs-chumushi-vs-fukamushi",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "chumushi-cha",
+      "kanji": "中蒸し茶",
+      "kana": "ちゅうむしちゃ",
+      "romaji": "Chumushi-cha",
+      "english": "Medium-steamed classic sencha",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Steamed for ~30–60 seconds (also called futsumushi), balancing intact needle elegance with rounded sweetness and mild briskness.",
+      "buying_tip": "An all-purpose daily sencha style that works equally well in ceramic sasame pots and glass infusers.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/asamushi-vs-chumushi-vs-fukamushi",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing"
+      ]
+    },
+    {
+      "id": "ishi-usu-biki",
+      "kanji": "石臼挽き",
+      "kana": "いしうすびき",
+      "romaji": "Ishi-usu biki",
+      "english": "Granite stone-mill ground",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Tencha slowly ground between rotating granite stone wheels (~30–40 g per hour) so friction heat never scorches delicate matcha aroma.",
+      "buying_tip": "True stone-milling is the hallmark of authentic ceremonial matcha; avoid cheap high-speed ball-milled powders that taste flat or dusty.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/matcha",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "tezumi",
+      "kanji": "手摘み",
+      "kana": "てづみ",
+      "romaji": "Tezumi",
+      "english": "Hand-picked whole shoots",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Plucked individually by hand rather than mechanical hedge shears, keeping tender buds intact without bruising or woody stems.",
+      "buying_tip": "Common on competition gyokuro, Uji tencha, and artisanal mountain sencha; expect pristine whole leaves and clean, sweet infusions.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/gyokuro",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "hi-ire",
+      "kanji": "火入れ",
+      "kana": "ひいれ",
+      "romaji": "Hi-ire",
+      "english": "Post-dry aroma finishing roast",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "Controlled final low-to-medium heat firing applied to crude tea (aracha) to stabilize moisture and lock in nutty or floral aromatics.",
+      "buying_tip": "Light hi-ire preserves fresh grassy brightness (Kagoshima/Miyazaki shincha), while stronger hi-ire creates sweet toasted depth (Shizuoka/Sayama).",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing"
+      ]
+    },
+    {
+      "id": "light-roast",
+      "kanji": "浅煎り",
+      "kana": "あさいり",
+      "romaji": "Asairi",
+      "english": "Light roast",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "浅 means shallow. On a hojicha packet it describes a lighter roast within the maker’s range.",
+      "buying_tip": "For Kaga Bocha, try a light roast if you want to taste more of the tea’s savory character.",
+      "aliases": [
+        "浅炒り",
+        "浅焙り",
+        "light roast"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/hojicha#hojicha-roast-levels",
+      "source_url": "https://japan-hojicha.org/read/hojicha-roast-levels",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing"
+      ]
+    },
+    {
+      "id": "dark-roast",
+      "kanji": "深煎り",
+      "kana": "ふかいり",
+      "romaji": "Fukairi",
+      "english": "Dark roast",
+      "category_slug": "processing",
+      "category": "Processing",
+      "meaning": "深 means deep. 深煎り describes a darker roast. 深蒸し describes how long the leaves were steamed.",
+      "buying_tip": "For Kaga Bocha, choose a darker roast for a stronger toasted aroma and more sweetness.",
+      "aliases": [
+        "深炒り",
+        "深焙り",
+        "dark roast"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/hojicha#hojicha-roast-levels",
+      "source_url": "https://japan-hojicha.org/read/hojicha-roast-levels",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::processing"
+      ]
+    },
+    {
+      "id": "yuki-jas",
+      "kanji": "有機JAS",
+      "kana": "ゆうきじゃす",
+      "romaji": "Yūki JAS",
+      "english": "Organic JAS mark",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Japan’s Organic JAS logo identifies products certified under its organic standards. Only certified operators can apply the mark.",
+      "buying_tip": "Check the ingredient list and origin separately. The logo tells you about organic production, while the tea name tells you what you’re buying.",
+      "aliases": [
+        "Yuki JAS",
+        "Yuuki JAS",
+        "Organic JAS"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/organic-japanese-green-tea-guide",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "yuki",
+      "kanji": "有機",
+      "kana": "ゆうき",
+      "romaji": "Yūki",
+      "english": "Organic",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "有機 means organic. In 有機宇治抹茶, 有機 describes the production method, 宇治 names Uji and 抹茶 identifies matcha.",
+      "buying_tip": "For tea sold as organic in Japan, look for the Organic JAS logo on the package. The word alone cannot verify a particular tea.",
+      "aliases": [
+        "yuki",
+        "yuuki",
+        "organic",
+        "オーガニック"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/organic-japanese-green-tea-guide",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "tanitsu-hinshu",
+      "kanji": "単一品種",
+      "kana": "たんいつひんしゅ",
+      "romaji": "Tan'itsu Hinshu",
+      "english": "Single-cultivar unblended lot",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Tea crafted from 100% one named cultivar (such as Saemidori, Okumidori, or Minekaori) rather than a multi-variety commercial blend.",
+      "buying_tip": "Choose 単一品種 when exploring distinct regional terroir and cultivar flavor signatures rather than standardized supermarket profiles.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea-cultivars",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "uji-cha",
+      "kanji": "宇治茶",
+      "kana": "うじちゃ",
+      "romaji": "Uji-cha",
+      "english": "Kyoto Uji-method regional tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Under the Kyoto tea chamber’s definition, a Kyoto business finishes the tea in Kyoto Prefecture using leaves grown in Kyoto, Nara, Shiga or Mie.",
+      "buying_tip": "Look for a separate growing location if you want tea from Uji City itself.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/uji-tea-kyoto",
+      "source_url": "https://ujicha.or.jp/knowledge/qa/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "shizuoka-cha",
+      "kanji": "静岡茶",
+      "kana": "しずおかちゃ",
+      "romaji": "Shizuoka-cha",
+      "english": "Shizuoka Prefecture origin tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Tea grown and finished across Shizuoka's diverse valleys and plateaus (Hon.yama, Kawane, Kakegawa, Makinohara) — Japan's historic tea heartland.",
+      "buying_tip": "Highland Shizuoka tends toward fragrant asamushi needles, while sunny Makinohara and Kakegawa excel at sweet fukamushi sencha.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/shizuoka-tea",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "kagoshima-cha",
+      "kanji": "鹿児島茶",
+      "kana": "かごしまちゃ",
+      "romaji": "Kagoshima-cha",
+      "english": "Kagoshima volcanic-soil tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Sun-drenched southern Kyushu tea grown in mineral-rich volcanic ash (Shirasu) soil — Japan's earliest mainland spring harvest and organic leader.",
+      "buying_tip": "Great place to hunt for vibrant Saemidori sencha, early April shincha, and clean Organic JAS lots.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/kagoshima-tea",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "yame-cha",
+      "kanji": "八女茶",
+      "kana": "やめちゃ",
+      "romaji": "Yame-cha",
+      "english": "Fukuoka Yame origin tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Misty river-valley tea from Yame, Fukuoka Prefecture — celebrated nationwide for competition-grade dentou hon-gyokuro and creamy sencha.",
+      "buying_tip": "When you spot 八女茶 on a pouch, expect dense umami, deep green color, and low astringency.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/yame-tea-fukuoka",
+      "source_url": "",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "nishio-matcha",
+      "kanji": "西尾抹茶",
+      "kana": "にしおまっちゃ",
+      "romaji": "Nishio Matcha",
+      "english": "Aichi Nishio regional-trademark matcha",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "西尾の抹茶 (Nishio no matcha) is a regional collective trademark for stone-milled matcha from Nishio and Anjo in Aichi Prefecture.",
+      "buying_tip": "The trademark covers local growing, tencha processing, refining and stone milling. Look for the full name, including の, on the packet.",
+      "aliases": [
+        "西尾の抹茶",
+        "にしおのまっちゃ",
+        "Nishio no matcha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/nishio-tea-aichi",
+      "source_url": "https://www.jpo.go.jp/system/trademark/gaiyo/chidan/shoukai/ichiran/5204296.html",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "chiran-cha",
+      "kanji": "知覧茶",
+      "kana": "ちらんちゃ",
+      "romaji": "Chiran-cha",
+      "english": "Chiran tea from Kagoshima",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Chiran is a tea name used across Minamikyushu, including Ei, Chiran and Kawanabe.",
+      "buying_tip": "Look for 深蒸し (deep steaming) or 煎茶 (sencha) beside 知覧 to identify the preparation.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/kagoshima-tea",
+      "source_url": "https://www.city.minamikyushu.lg.jp/chirancha/about/chiranchatoha/8110.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "ise-cha",
+      "kanji": "伊勢茶",
+      "kana": "いせちゃ",
+      "romaji": "Ise-cha",
+      "english": "Ise tea from Mie",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Ise tea is a regional name for green tea from Mie Prefecture. It covers several styles, including kabusecha and deep-steamed sencha.",
+      "buying_tip": "Look for かぶせ茶 for shaded leaves or 深蒸し for deep steaming.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/ise-tea-mie",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ise_tya.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "ureshino-cha",
+      "kanji": "嬉野茶",
+      "kana": "うれしのちゃ",
+      "romaji": "Ureshino-cha",
+      "english": "Saga Ureshino curled & pan-fired tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Signature Kyushu tea from hot-spring town Ureshino in Saga Prefecture, specializing in curled mushisei tamaryokucha and pan-fired kamairicha.",
+      "buying_tip": "Pick Ureshino-cha when you want round, comma-curled leaves with gentle body and zero harsh grassy edge.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/ureshino-tea-saga",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "kaga-bocha",
+      "kanji": "加賀棒茶",
+      "kana": "かがぼうちゃ",
+      "romaji": "Kaga Bocha",
+      "english": "Roasted stem tea from Ishikawa",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "棒茶 means stem tea. Kaga Bocha identifies a tea finished by roasting stems in Ishikawa Prefecture.",
+      "buying_tip": "Look separately for the growing region if you want to know where the stems came from.",
+      "aliases": [
+        "Kaga boucha",
+        "Kaga bōcha"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/kaga-bocha-ishikawa",
+      "source_url": "https://www.jpo.go.jp/system/trademark/gaiyo/chidan/shoukai/ichiran/6219164.html",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "asamiya-cha",
+      "kanji": "朝宮茶",
+      "kana": "あさみやちゃ",
+      "romaji": "Asamiya-cha",
+      "english": "Asamiya tea from Shiga",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "The name points to the mountain district of Asamiya in Shigaraki, Koka City, Shiga Prefecture.",
+      "buying_tip": "Read the next word for the style. 朝宮煎茶 pairs Asamiya with sencha.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/asamiya-tea-shiga",
+      "source_url": "https://www.biwako-visitors.jp/spot/detail/23383/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "kumamoto-cha",
+      "kanji": "くまもと茶",
+      "kana": "くまもとちゃ",
+      "romaji": "Kumamoto-cha",
+      "english": "Green tea from Kumamoto",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "The name identifies green tea produced in Kumamoto Prefecture. A pack can blend leaves from several growers.",
+      "buying_tip": "Check the producer and cultivar lines if you want a single farm or variety.",
+      "aliases": [
+        "熊本茶"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/kumamoto-tea",
+      "source_url": "https://www.jakk.or.jp/kumamotocha/goods.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "miyazaki-cha",
+      "kanji": "みやざき茶",
+      "kana": "みやざきちゃ",
+      "romaji": "Miyazaki-cha",
+      "english": "Tea from Miyazaki",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Miyazaki growers make both steamed teas and pan-fired green tea. The place name alone leaves the method open.",
+      "buying_tip": "Look for 釜炒り茶 if you want a pan-fired tea.",
+      "aliases": [
+        "宮崎茶"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/miyazaki-tea",
+      "source_url": "https://www.maff.go.jp/kyusyu/syohianzen/attach/pdf/Heya250507-1.pdf#page=6",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "murakami-cha",
+      "kanji": "村上茶",
+      "kana": "むらかみちゃ",
+      "romaji": "Murakami-cha",
+      "english": "Murakami tea from Niigata",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "村上 names the tea region of Murakami in Niigata Prefecture.",
+      "buying_tip": "On a bag marked 村上煎茶, read 村上 as the place and 煎茶 as the tea style.",
+      "aliases": [
+        "Murakami tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/murakami-tea-niigata",
+      "source_url": "https://www.pref.niigata.lg.jp/sec/murakami_kikaku/1277247715429.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "sashima-cha",
+      "kanji": "さしま茶",
+      "kana": "さしまちゃ",
+      "romaji": "Sashima-cha",
+      "english": "Sashima tea from Ibaraki",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "さしま points to a tea-growing area in western Ibaraki Prefecture.",
+      "buying_tip": "Check for 粉末緑茶 on the same packet. That means powdered green tea, which you stir into water.",
+      "aliases": [
+        "Sashima tea"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/sashima-tea-ibaraki",
+      "source_url": "https://exports.pref.ibaraki.jp/product/detail?id=715004",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "sayama-cha",
+      "kanji": "狭山茶",
+      "kana": "さやまちゃ",
+      "romaji": "Sayama-cha",
+      "english": "Sayama tea",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "The Sayama tea region extends across parts of Saitama and neighboring western Tokyo. The tea takes its name from a wider area than Sayama City.",
+      "buying_tip": "Check the origin line for the specific growing area. ブレンド means blend.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/sayama-tea-saitama",
+      "source_url": "https://saichakyo.com/sayama-main.php",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "yamato-cha",
+      "kanji": "大和茶",
+      "kana": "やまとちゃ",
+      "romaji": "Yamato-cha",
+      "english": "Yamato tea from Nara",
+      "category_slug": "region-seal",
+      "category": "Region & Seal",
+      "meaning": "Yamato is a regional tea name associated with Nara and the Yamato Plateau.",
+      "buying_tip": "Look for 大和 followed by 煎茶 for green tea or 和紅茶 for Japanese black tea.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea/yamato-tea-nara",
+      "source_url": "https://www.city.nara.lg.jp/site/naranoshoku/5761.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::region-seal"
+      ]
+    },
+    {
+      "id": "asahi",
+      "kanji": "あさひ",
+      "kana": "あさひ",
+      "romaji": "Asahi",
+      "english": "Uji cultivar for tencha",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Kyoto records Asahi as Hirano No. 11, a selection from Uji tea plants valued for tencha, the tea milled into matcha.",
+      "buying_tip": "Look for 品種 (cultivar) beside あさひ. A name on the front of a tin alone may be a product name.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/asahi",
+      "source_url": "https://www.pref.kyoto.jp/chaken/mame_ujihinnshu.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "asatsuyu",
+      "kanji": "あさつゆ",
+      "kana": "あさつゆ",
+      "romaji": "Asatsuyu",
+      "english": "Tea cultivar selected from Uji plants",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Asatsuyu is a Japanese green tea cultivar selected from Uji seed stock. It is also one of the parents of Saemidori.",
+      "buying_tip": "Read the word beside the name. 煎茶 means sencha leaves and 抹茶 means matcha powder.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/asatsuyu",
+      "source_url": "https://www.naro.go.jp/publicity_report/publication/archive/files/vt_s_1.pdf#page=74",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "benifuuki",
+      "kanji": "べにふうき",
+      "kana": "べにふうき",
+      "romaji": "Benifuuki",
+      "english": "Aromatic wakocha & methylated-catechin cultivar",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Bred from Assam-hybrid lineage for Japanese black tea (wakocha) and semi-oxidized teas with floral citrus warmth and brisk structure.",
+      "buying_tip": "Look for べにふうき on single-origin wakocha tins when you want deeper body and crisp aromatic finish.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/benifuuki",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "gokou",
+      "kanji": "ごこう",
+      "kana": "ごこう",
+      "romaji": "Gokou",
+      "english": "Uji cultivar for gyokuro and matcha",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Kyoto lists this selection from Uji tea plants as ごこう. You may see its name written Gokou, Goko or Gokō in English.",
+      "buying_tip": "Check the tea style before brewing. Whisk 抹茶 (matcha) as powder and steep 玉露 (gyokuro) as leaves.",
+      "aliases": [
+        "Goko",
+        "Gokō"
+      ],
+      "guide_url": "https://www.prefecturestea.com/cultivar/gokou",
+      "source_url": "https://www.pref.kyoto.jp/chaken/mame_ujihinnshu.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "okumidori",
+      "kanji": "おくみどり",
+      "kana": "おくみどり",
+      "romaji": "Okumidori",
+      "english": "Late-maturing cultivar for sencha and matcha",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Breeders crossed Yabukita with Shizuoka Zairai No. 16. The first spring crop was ready about eight days after Yabukita in the original trials.",
+      "buying_tip": "A later spring picking can still be the first harvest. Check for 一番茶 (first crop) if that matters to you.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/okumidori",
+      "source_url": "https://www.jstage.jst.go.jp/article/cha1953/1975/43/1975_43_1/_pdf#page=2",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "saemidori",
+      "kanji": "さえみどり",
+      "kana": "さえみどり",
+      "romaji": "Saemidori",
+      "english": "Sweet vivid-jade southern cultivar",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Cross of Yabukita × Asatsuyu prized across Kagoshima, Miyazaki, and Yame for striking bright green liquor, high umami, and minimal bitterness.",
+      "buying_tip": "Look for the extra え (e) after さ. On a bag marked さえみどり煎茶, the final two characters tell you the tea is sencha.",
+      "aliases": [
+        "冴え緑"
+      ],
+      "guide_url": "https://www.prefecturestea.com/cultivar/saemidori",
+      "source_url": "https://www.naro.go.jp/publicity_report/publication/files/cha_hinshu_handbook06.pdf#page=12",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "samidori",
+      "kanji": "さみどり",
+      "kana": "さみどり",
+      "romaji": "Samidori",
+      "english": "Uji cultivar for tencha and gyokuro",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Masajiro Koyama selected this cultivar from local tea plants in Uji. Growers use it for tencha, the leaf milled into matcha, and for gyokuro.",
+      "buying_tip": "On a tin marked さみどり抹茶, 抹茶 means matcha. Samidori can also be a product name. Check for 品種 (cultivar) beside さみどり.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/samidori",
+      "source_url": "https://www.pref.kyoto.jp/chaken/mame_ujihinnshu.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "yabukita",
+      "kanji": "やぶきた",
+      "kana": "やぶきた",
+      "romaji": "Yabukita",
+      "english": "Japan's benchmark balanced cultivar",
+      "category_slug": "cultivar",
+      "category": "Cultivar",
+      "meaning": "Selected in Shizuoka from about 1887, Yabukita covers about two-thirds of Japan's tea area and defines classic sencha's brisk grassy-sweet equilibrium.",
+      "buying_tip": "For a regional comparison, try two Yabukita senchas from different prefectures with the same harvest season and steaming style.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/cultivar/yabukita",
+      "source_url": "",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::cultivar"
+      ]
+    },
+    {
+      "id": "shomikigen",
+      "kanji": "賞味期限",
+      "kana": "しょうみきげん",
+      "romaji": "Shomikigen",
+      "english": "Best-before date",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "The maker expects the unopened tea to keep its quality through this date when stored as directed. For example, 2027.05 covers all of May 2027.",
+      "buying_tip": "Add 2018 to any Reiwa (R / 令和) year stamp: R8.05.15 = May 15, 2026. Because best-before dates do not tell you the harvest year, look separately for 摘採日 (picking date).",
+      "aliases": [
+        "best before",
+        "best before date",
+        "shōmi kigen",
+        "shoumi kigen"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "shohi-kigen",
+      "kanji": "消費期限",
+      "kana": "しょうひきげん",
+      "romaji": "Shōhi kigen",
+      "english": "Use-by date",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "This is the use-by mark. The similar-looking 賞味期限 is the best-before mark.",
+      "buying_tip": "Check the first two characters carefully: 消費期限 is a strict safety use-by date for perishable foods, whereas dry tea pouches almost always carry 賞味期限 (best-before for peak aroma while unopened).",
+      "aliases": [
+        "shohi kigen",
+        "shouhi kigen",
+        "use by",
+        "use by date"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "reiwa-year-stamp",
+      "kanji": "令和 / R年",
+      "kana": "れいわ（あーるねん）",
+      "romaji": "Reiwa (R-year date stamp)",
+      "english": "Japanese Reiwa era year (add 2018)",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "Japanese tea tins and pouches frequently print best-before or harvest dates using the Reiwa imperial era prefix 令和 or R (starting May 2019 = 令和元年 / R1).",
+      "buying_tip": "Quick mental math: add 2018 to any Reiwa number — R7 = 2025, R8 = 2026, R9 = 2027 (so R8.05.15 means May 15, 2026). Beware confusing R8 with 2028!",
+      "aliases": [
+        "令和元年",
+        "R8",
+        "令和8年",
+        "R7",
+        "R9"
+      ],
+      "guide_url": "https://www.prefecturestea.com/japanese-tea-label-decoder#package-dates",
+      "source_url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "tekisaibi",
+      "kanji": "摘採日",
+      "kana": "てきさいび",
+      "romaji": "Tekisaibi",
+      "english": "Picking date",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "The day the leaves were picked. A grower may give a range when a harvest takes several days.",
+      "buying_tip": "摘採 means plucking/harvesting. Spotting 摘採日 on a single-estate pouch tells you the exact harvest date — far more revealing than a 12-month best-before stamp (賞味期限).",
+      "aliases": [
+        "harvest date",
+        "picked",
+        "picked on",
+        "picking date"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-tea-harvest-seasons",
+      "source_url": "https://kaneka-kitagawa-tea.stores.jp/items/570b893c6c96e6c989011a00",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "seizo-nen-gappi",
+      "kanji": "製造年月日",
+      "kana": "せいぞうねんがっぴ",
+      "romaji": "Seizō nengappi",
+      "english": "Date of manufacture",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "The year, month and day of manufacture. The Japanese tea trade’s bulk label example uses this heading for finished tea.",
+      "buying_tip": "Look for a separate picking date if you want to know how long the leaves spent in storage before finishing.",
+      "aliases": [
+        "seizo nengappi",
+        "seizou nengappi",
+        "manufacturing date",
+        "manufactured",
+        "production date"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.nihon-cha.or.jp/pdf/hyoujikijyun.pdf#page=11",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "fukurozumebi",
+      "kanji": "袋詰め日",
+      "kana": "ふくろづめび",
+      "romaji": "Fukurozumebi",
+      "english": "Bagging date",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "The date the tea went into its bag. A producer may store a batch before dividing it into retail pouches.",
+      "buying_tip": "If a seller says freshly packed, ask which harvest went into the bag.",
+      "aliases": [
+        "bagged",
+        "packing date",
+        "packed on",
+        "bagging date",
+        "packaging date"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-buy-fresh-japanese-green-tea",
+      "source_url": "https://zest-net.jp/e-otya/preservation.cgi",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "ingredients",
+      "kanji": "原材料名",
+      "kana": "げんざいりょうめい",
+      "romaji": "Genzairyōmei",
+      "english": "Ingredients",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "大麦 means barley. On a genmaicha packet, 米 means rice, 緑茶 means green tea and 抹茶 means matcha. 日本 in parentheses gives the country of origin for that ingredient.",
+      "buying_tip": "Look for 抹茶 in the list to check whether the maker added matcha to the blend.",
+      "aliases": [
+        "genzairyoumei",
+        "genzairyomei",
+        "原材料",
+        "ingredients"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.itoen.jp/products/41783/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "ingredient-origin",
+      "kanji": "原料原産地名",
+      "kana": "げんりょうげんさんちめい",
+      "romaji": "Genryō gensanchimei",
+      "english": "Ingredient origin",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "On a Japanese green tea packet, this tells you where the leaves grew. 国産 means Japan and leaves the prefecture unspecified.",
+      "buying_tip": "Do not confuse this with 製造所 (packing/factory site). Read 原料原産地名 or the prefecture in parentheses beside 緑茶 (e.g., 静岡県) to see where the leaves actually grew.",
+      "aliases": [
+        "原料原産地",
+        "ingredient origin",
+        "genryou gensanchimei"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_240328_13.pdf#page=27",
+      "in_live_quiz": true,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date",
+        "tea-label::quiz-featured"
+      ]
+    },
+    {
+      "id": "manufacturing-site",
+      "kanji": "製造所",
+      "kana": "せいぞうしょ",
+      "romaji": "Seizōsho",
+      "english": "Manufacturing site",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "This address identifies the factory. A tea maker in Kyoto can use leaves grown in another prefecture.",
+      "buying_tip": "Check the ingredient origin before choosing a tea for its growing region.",
+      "aliases": [
+        "manufacturing site",
+        "seizousho",
+        "factory address"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.caa.go.jp/policies/policy/food_labeling/information/pamphlets/assets/food_labeling_cms201_261120_01.pdf#page=33",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "sugar",
+      "kanji": "砂糖",
+      "kana": "さとう",
+      "romaji": "Satō",
+      "english": "Sugar",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "When 砂糖 appears in 原材料名 (ingredients), the maker has added sugar.",
+      "buying_tip": "For plain matcha, look for a single tea ingredient. On a sweetened mix, the net weight includes the sugar, so you cannot use it as the weight of tea alone.",
+      "aliases": [
+        "satou",
+        "sugar"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.muji.com/public/media/jp/doc/item/13_4550583992545_00001.pdf",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "milk-ingredients",
+      "kanji": "乳成分",
+      "kana": "にゅうせいぶん",
+      "romaji": "Nyūseibun",
+      "english": "Milk ingredients",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "乳成分を含む means the product contains milk ingredients. On a latte packet, look for this phrase in parentheses after the creamer or at the end of the ingredient list.",
+      "buying_tip": "Check the full label on the packet you have. A mix that calls for water can already contain milk.",
+      "aliases": [
+        "乳成分を含む",
+        "contains milk ingredients"
+      ],
+      "guide_url": "https://www.prefecturestea.com/tea/matcha#matcha-dairy",
+      "source_url": "https://agf.ajinomoto.co.jp/product/detail/77037",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "skim-milk-powder",
+      "kanji": "脱脂粉乳",
+      "kana": "だっしふんにゅう",
+      "romaji": "Dasshi funnyū",
+      "english": "Skim milk powder",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "Milk with most of the fat removed, dried into powder. Some instant tea latte mixes include it.",
+      "buying_tip": "If you see 脱脂粉乳 in the ingredients, the mix already contains dairy even when you prepare it with oat milk.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/tea/matcha#matcha-dairy",
+      "source_url": "https://agf.ajinomoto.co.jp/product/detail/77037",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "caffeine",
+      "kanji": "カフェイン",
+      "kana": "かふぇいん",
+      "romaji": "Kafein",
+      "english": "Caffeine",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "Look for the amount in mg. The phrase 100ml当たり means per 100 ml. Check how much you plan to drink.",
+      "buying_tip": "Ito En lists 13 mg per 100 ml for its Japanese Oi Ocha green tea. The whole 600 ml bottle has about 78 mg (13 × 6). Half has about 39 mg.",
+      "aliases": [],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide#bottle-caffeine",
+      "source_url": "https://www.itoen.jp/products/45534/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "per-100-ml",
+      "kanji": "100ml当たり",
+      "kana": "ひゃくみりりっとるあたり",
+      "romaji": "Hyaku miririttoru atari",
+      "english": "Per 100 ml",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "表示単位 gives the amount the figures refer to. When it says 100ml当たり, a 600 ml bottle contains six of those portions.",
+      "buying_tip": "On Ito En's Japanese Oi Ocha green tea, カフェイン is caffeine (13 mg per 100 ml) and カテキン is catechins (40 mg per 100 ml). Multiply the caffeine figure by bottle volume (e.g., 13 mg × 6 = 78 mg for a 600 ml bottle).",
+      "aliases": [
+        "100mlあたり",
+        "表示単位：100ml当たり",
+        "表示単位:100mlあたり",
+        "per 100 ml"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide#bottle-caffeine",
+      "source_url": "https://www.itoen.jp/products/45534/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "tea-bag",
+      "kanji": "ティーバッグ",
+      "kana": "てぃーばっぐ",
+      "romaji": "Tī baggu",
+      "english": "Tea bag",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "ティーバッグ means tea bag. On a box of green tea, 20袋 means 20 bags and 1袋（1.8g） means each bag holds 1.8 g.",
+      "buying_tip": "The grams measure dry tea. For caffeine, check how much water the maker used and how long the bag steeped.",
+      "aliases": [
+        "tea bag",
+        "tea bags"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/green-tea-vs-black-tea-caffeine#tea-bag-caffeine",
+      "source_url": "https://www.itoen.jp/products/41921/",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    },
+    {
+      "id": "net-contents",
+      "kanji": "内容量",
+      "kana": "ないようりょう",
+      "romaji": "Naiyōryō",
+      "english": "Net contents",
+      "category_slug": "packaging-date",
+      "category": "Packaging & Date Stamp",
+      "meaning": "The amount in the pack. In 2.3g × 50袋, each of the 50 tea bags holds 2.3 grams.",
+      "buying_tip": "Multiply the grams per bag by the number of bags to compare the total weight with a loose tea pouch.",
+      "aliases": [
+        "naiyouryou",
+        "naiyoryo",
+        "net weight",
+        "net contents"
+      ],
+      "guide_url": "https://www.prefecturestea.com/learn/how-to-read-japanese-tea-labels",
+      "source_url": "https://www.o-cha.net/teacha/nomikata/ryokuchahyouji.html",
+      "in_live_quiz": false,
+      "tags": [
+        "japanese-tea",
+        "tea-label",
+        "tea-label::packaging-date"
+      ]
+    }
+  ]
+}

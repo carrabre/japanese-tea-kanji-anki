@@ -1,0 +1,114 @@
+# Japanese Tea Label Kanji — Anki Deck (91 Cards)
+
+[![Release v1.0.0](https://img.shields.io/github/v/release/carrabre/japanese-tea-kanji-anki?label=Download%20.apkg&color=2f5a3e)](https://github.com/carrabre/japanese-tea-kanji-anki/releases/latest)
+[![Cards: 91](https://img.shields.io/badge/cards-91%20verified%20terms-2f5a3e)](#whats-inside)
+[![License: MIT / CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-informational)](LICENSE)
+
+Read Japanese tea tins, supermarket pouches, and back-of-pack stamps with confidence — whether you are studying Japanese, shopping in Kyoto or Tokyo, or picking out matcha and sencha online.
+
+- **Direct Anki download:** [`japanese-tea-label-kanji.apkg`](https://github.com/carrabre/japanese-tea-kanji-anki/releases/latest/download/japanese-tea-label-kanji.apkg) (Anki Desktop, AnkiMobile, AnkiDroid, light & dark mode)
+- **Practice live in your browser:** [Daily Japanese Tea Label Kanji Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Decode full tins, blends & Reiwa dates:** [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+
+---
+
+## What's Inside
+
+All **91 cards** are sourced from the verified [Prefectures Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) and [Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz), ordered from everyday high-frequency tea styles up to regional seals, cultivars, and back-of-pack stamps. Every card includes clean hierarchical tags (`tea-label::tea-style`, `tea-label::harvest-flush`, `tea-label::quiz-featured`, etc.) so you can study the full deck or filter by category.
+
+| Category | Cards | Examples |
+| --- | ---: | --- |
+| **Tea Style** | 35 | 煎茶 (sencha), 抹茶 (matcha), ほうじ茶 (hojicha), 玉露 (gyokuro), 抹茶入り玄米茶 (matcha-iri genmaicha), 粉末茶 (funmatsucha), 麦茶 (mugicha), 蕎麦茶 (sobacha) |
+| **Region & Seal** | 19 | 有機JAS (Organic JAS), 単一品種 (single cultivar), 宇治茶 (Uji-cha), 静岡茶 (Shizuoka-cha), 鹿児島茶 (Kagoshima-cha), 八女茶 (Yame-cha), 西尾抹茶 (Nishio matcha), 加賀棒茶 (Kaga bōcha) |
+| **Packaging & Date Stamp** | 16 | 賞味期限 (best-before), 消費期限 (use-by), 令和 / R年 (Reiwa era year), 摘採日 (picking date), 原材料名 (ingredients), 原料原産地名 (ingredient origin), 製造所 (packing factory), 砂糖 (sugar), 乳成分 (milk ingredients) |
+| **Processing** | 8 | 深蒸し茶 (deep-steamed), 浅蒸し茶 (light-steamed), 石臼挽き (stone-milled), 手摘み (hand-picked), 火入れ (aroma firing), 浅煎り / 深煎り (light / dark roast) |
+| **Cultivar** | 8 | やぶきた (Yabukita), さえみどり (Saemidori), さみどり (Samidori), おくみどり (Okumidori), ごこう (Gokou), あさひ (Asahi), あさつゆ (Asatsuyu), べにふうき (Benifuuki) |
+| **Harvest & Flush** | 5 | 一番茶 (first flush), 新茶 (new spring tea), 二番茶 (second flush), 秋冬番茶 (autumn/winter bancha), 蔵出し (cellar-aged autumn release) |
+| **Total** | **91** | **All terms verified with kana, romaji, meaning & Japan-shopping pitfall tips** |
+
+---
+
+## Sample Card Previews
+
+### Card 1 — Supermarket Blend Pitfall
+
+> **Front**  
+> `TEA STYLE`  
+> # 抹茶入り玄米茶  
+> *Decode reading, meaning & buying tip*
+>
+> **Back**  
+> **まっちゃいりげんまいちゃ** · *Matcha-iri genmaicha*  
+> **Genmaicha blended with matcha**  
+> 玄米茶 is green tea with toasted rice, and 抹茶入り means matcha powder is blended in for a brighter emerald cup and extra umami.  
+> **Supermarket & Label Tip:** Watch for 入り (*iri*, "with/added"): this is steeped as leaf tea or a tea bag — it is NOT pure whisking matcha. Check for ティーバッグ (tea bag) or インスタント (instant powder).
+
+### Card 2 — Reiwa Era Date Stamp
+
+> **Front**  
+> `PACKAGING & DATE STAMP`  
+> # 令和 / R年  
+> *Decode reading, meaning & buying tip*
+>
+> **Back**  
+> **れいわ（あーるねん）** · *Reiwa (R-year date stamp)*  
+> **Japanese Reiwa era year (add 2018)**  
+> Japanese tea tins and pouches frequently print best-before or harvest dates using the Reiwa imperial era prefix 令和 or R (starting May 2019 = 令和元年 / R1).  
+> **Supermarket & Label Tip:** Quick mental math: add 2018 to any Reiwa number — R7 = 2025, R8 = 2026, R9 = 2027 (so `R8.05.15` means May 15, 2026). Beware confusing R8 with 2028!
+
+### Card 3 — Origin vs. Factory Address
+
+> **Front**  
+> `PACKAGING & DATE STAMP`  
+> # 原料原産地名  
+> *Decode reading, meaning & buying tip*
+>
+> **Back**  
+> **げんりょうげんさんちめい** · *Genryō gensanchimei*  
+> **Ingredient origin**  
+> On a Japanese green tea packet, this tells you where the leaves grew. 国産 means Japan and leaves the prefecture unspecified.  
+> **Supermarket & Label Tip:** Do not confuse this with 製造所 (packing/factory site). Read 原料原産地名 or the prefecture in parentheses beside 緑茶 (e.g., 静岡県) to see where the leaves actually grew.
+
+---
+
+## How to Import into Anki
+
+1. **Download** [`japanese-tea-label-kanji.apkg`](https://github.com/carrabre/japanese-tea-kanji-anki/releases/latest/download/japanese-tea-label-kanji.apkg) from the [Latest Release](https://github.com/carrabre/japanese-tea-kanji-anki/releases/latest) (or from [`dist/japanese-tea-label-kanji.apkg`](dist/japanese-tea-label-kanji.apkg)).
+2. **Import into Anki:**
+   - **Anki Desktop (macOS / Windows / Linux):** Double-click `japanese-tea-label-kanji.apkg` or choose **File → Import…**.
+   - **AnkiMobile (iOS) / AnkiDroid (Android):** Open the `.apkg` file and select **Open in Anki**.
+3. **Study & Filter:** Start the **Japanese Tea Label Kanji** deck right away, or use the Anki Browser to create filtered decks by tag (e.g., `tag:tea-label::packaging-date` before a Japan trip).
+
+Prefer spreadsheets, Obsidian, Quizlet, or custom SRS scripts? Clean plain-text exports are included in [`data/`](data/):
+- [`data/tea-label-kanji.csv`](data/tea-label-kanji.csv) — RFC 4180 UTF-8 CSV
+- [`data/tea-label-kanji.tsv`](data/tea-label-kanji.tsv) — Tab-separated UTF-8 TSV
+- [`data/tea-label-kanji.json`](data/tea-label-kanji.json) — Structured JSON with metadata, aliases, tags, and reference URLs
+
+---
+
+## Rebuilding & Validating from Source
+
+The deck generator and validator use **Python 3 standard library only** (`sqlite3`, `zipfile`, `json`, `csv`, `hashlib`) — zero pip installs required.
+
+```bash
+# Rebuild dist/japanese-tea-label-kanji.apkg, data/tea-label-kanji.csv, and data/tea-label-kanji.tsv
+python3 scripts/build_deck.py
+
+# Run full ZIP, SQLite schema, JSON, checksum, and field-integrity verification
+python3 scripts/validate_apkg.py
+```
+
+---
+
+## Related Open Tools & Data
+
+- **Daily Japanese Tea Label Quiz:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Interactive Tea Label Decoder (blends, dates & packet weights):** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **100-Year Japanese Tea Production & Matcha Open Data:** [`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)
+
+---
+
+## License
+
+- **Generator & validation scripts** (`scripts/`): [MIT License](LICENSE)
+- **Card dataset & study notes** (`data/`, `dist/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution to [Prefectures](https://www.prefecturestea.com).
