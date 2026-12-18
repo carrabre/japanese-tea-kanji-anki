@@ -7,7 +7,8 @@
 Read Japanese tea tins, supermarket pouches, and back-of-pack stamps with confidence — whether you are studying Japanese, shopping in Kyoto or Tokyo, or picking out matcha and sencha online.
 
 - **Direct Anki download:** [`japanese-tea-label-kanji.apkg`](https://github.com/carrabre/japanese-tea-kanji-anki/releases/latest/download/japanese-tea-label-kanji.apkg) (Anki Desktop, AnkiMobile, AnkiDroid, light & dark mode)
-- **Practice live in your browser:** [Daily Japanese Tea Label Kanji Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Practice live in your browser:** [Daily Japanese Tea Label Kanji Quiz (with Past Daily Archive)](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Interactive Konbini & Vending Bottle Decoder:** [Japanese Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)
 - **Decode full tins, blends & Reiwa dates:** [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
 
 ---
@@ -102,13 +103,15 @@ python3 scripts/validate_apkg.py
 
 ## Related Open Tools & Data
 
-- **Daily Japanese Tea Label Quiz:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
-- **Interactive Tea Label Decoder (blends, dates & packet weights):** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **Daily Japanese Tea Label Quiz & Past Daily Archive:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Interactive Konbini & Vending Bottle Decoder:** [prefecturestea.com/learn/japanese-bottled-tea-guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)
+- **Interactive Tea Label Decoder (88 terms, blends & dates):** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
 - **100-Year Japanese Tea Production & Matcha Open Data:** [`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)
 
 ---
 
 ## License
 
-- **Generator & validation scripts** (`scripts/`): [MIT License](LICENSE)
-- **Card dataset & study notes** (`data/`, `dist/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution to [Prefectures](https://www.prefecturestea.com).
+- **Card dataset & Anki deck** (`data/`, `dist/`): [CC BY 4.0](LICENSE) — attribution to [Prefectures](https://www.prefecturestea.com)
+- **Generator & validation scripts** (`scripts/`): [MIT License](LICENSE-MIT)
+- **Dual-license notice:** See [`NOTICE`](NOTICE)

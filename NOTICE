@@ -1,0 +1,14 @@
+Dual License Notice
+===================
+
+1. Flashcard Dataset & Anki Deck (data/, dist/) — CC BY 4.0 (see LICENSE)
+The flashcard text, readings, and study notes are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+When redistributing or adapting the deck, please credit Prefectures
+(https://www.prefecturestea.com/japanese-tea-label-decoder).
+
+2. Software (scripts/) — MIT License (see LICENSE-MIT)
+The deck generator and validation Python scripts are licensed under the MIT
+License.
