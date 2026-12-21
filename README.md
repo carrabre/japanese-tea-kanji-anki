@@ -126,9 +126,3 @@ python3 scripts/validate_apkg.py
 - **Card dataset & Anki deck** (`data/`, `dist/`): [CC BY 4.0](LICENSE) — attribution to [Prefectures](https://www.prefecturestea.com)
 - **Generator & validation scripts** (`scripts/`): [MIT License](LICENSE-MIT)
 - **Dual-license notice:** See [`NOTICE`](NOTICE)
-
----
-
-## Taste Single-Prefecture Japanese Tea
-
-Maintained by [Prefectures Tea](https://www.prefecturestea.com). Compare deep-steamed Fukuoka sencha and Miyazaki Nichinan-Midori side by side with our [Japanese Tea Samplers & Starter Kits](https://www.prefecturestea.com/japanese-tea-sampler) (standard US shipping included), or request café/restaurant trade pricing on our [Wholesale Japanese Green Tea](https://www.prefecturestea.com/wholesale) desk.
