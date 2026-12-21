@@ -10,6 +10,8 @@ Read Japanese tea tins, supermarket pouches, and back-of-pack stamps with confid
 - **Practice live in your browser:** [Daily Japanese Tea Label Kanji Quiz (with Past Daily Archive)](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - **Interactive Konbini & Vending Bottle Decoder:** [Japanese Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)
 - **Decode full tins, blends & Reiwa dates:** [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **Convert date stamps & Reiwa years:** [Japanese Expiration Date & Reiwa Year Converter](https://www.prefecturestea.com/japanese-tea-expiration-calculator) (reads `R8.10.15`, `令和8年10月`, `26.10.15` and `261015`)
+- **Planning a tea trip to Japan:** [Japan Tea Travel Guide](https://www.prefecturestea.com/japan-tea-travel-guide) (konbini bottles, Uji, Shizuoka and Yame visits, tea ceremony etiquette)
 
 ---
 
