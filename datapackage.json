@@ -1,0 +1,48 @@
+{
+  "profile": "tabular-data-package",
+  "name": "japanese-tea-kanji-anki",
+  "title": "Japanese Tea Label Kanji Vocabulary Dataset (91 Terms)",
+  "description": "91 Japanese tea packaging kanji terms (harvest grades, steaming levels, cultivars, regions, and expiration labels) with kana, romaji, English meanings, and buying tips.",
+  "homepage": "https://www.prefecturestea.com/japanese-tea-label-quiz",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prefectures Tea Japanese Tea Label Decoder",
+      "path": "https://www.prefecturestea.com/japanese-tea-label-decoder"
+    },
+    {
+      "title": "Prefectures Tea Japanese Tea Label Quiz",
+      "path": "https://www.prefecturestea.com/japanese-tea-label-quiz"
+    }
+  ],
+  "resources": [
+    {
+      "name": "tea-label-kanji-csv",
+      "path": "data/tea-label-kanji.csv",
+      "title": "91 Japanese tea packaging kanji terms (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "tea-label-kanji-tsv",
+      "path": "data/tea-label-kanji.tsv",
+      "title": "91 Japanese tea packaging kanji terms (Anki-ready TSV)",
+      "format": "tsv",
+      "mediatype": "text/tab-separated-values"
+    },
+    {
+      "name": "tea-label-kanji-json",
+      "path": "data/tea-label-kanji.json",
+      "title": "91 Japanese tea packaging kanji terms (structured JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

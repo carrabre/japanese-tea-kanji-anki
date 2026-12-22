@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Japanese Tea Label Kanji Open Vocabulary Dataset & Anki Deck (91 Cards)"
+message: "If you use this 91-term Japanese tea label kanji dataset or Anki deck, please cite Prefectures Tea."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/japanese-tea-kanji-anki"
+url: "https://www.prefecturestea.com/japanese-tea-label-quiz"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+keywords:
+  - japanese
+  - kanji
+  - anki
+  - flashcards
+  - japanese-tea
+  - green-tea
+  - matcha
+  - vocabulary
+  - open-data
